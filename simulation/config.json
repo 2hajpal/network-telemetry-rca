@@ -1,0 +1,141 @@
+{
+  "hosts": [
+    "120",
+    "121",
+    "118",
+    "123",
+    "111",
+    "117",
+    "128",
+    "132"
+  ],
+  "phases": {
+    "normal_s": 30,
+    "fault_s": 60,
+    "post_action_s": 60
+  },
+  "traffic": {
+    "payload_bytes": 1000,
+    "port": 43127,
+    "min_bps": 700000,
+    "max_bps": 850000,
+    "block_s": 5,
+    "reverse_bps": 64000
+  },
+  "collector": {
+    "interval": 1,
+    "control_interval": 5,
+    "probe_interval": 5,
+    "workers": 16,
+    "command_timeout": 6
+  },
+  "history_frames": 30,
+  "forecast_seconds": [
+    30,
+    60
+  ],
+  "path_settle_timeout_s": 150,
+  "faults": {
+    "link_down": {
+      "levels": [
+        {
+          "level": null,
+          "parameters": {}
+        }
+      ],
+      "actions": [
+        {
+          "id": "restore_link",
+          "parameters": {}
+        }
+      ]
+    },
+    "link_flap": {
+      "levels": [
+        {
+          "level": "mild",
+          "parameters": {
+            "down_s": 2,
+            "up_s": 8,
+            "stable_at_s": 120
+          }
+        },
+        {
+          "level": "strong",
+          "parameters": {
+            "down_s": 3,
+            "up_s": 7,
+            "stable_at_s": 120
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "wait_stable_up",
+          "parameters": {
+            "hold_s": 7
+          }
+        },
+        {
+          "id": "wait_stable_up",
+          "parameters": {
+            "hold_s": 15
+          }
+        }
+      ]
+    },
+    "link_packet_corruption": {
+      "levels": [
+        {
+          "level": "mild",
+          "parameters": {
+            "corruption_percent": 1
+          }
+        },
+        {
+          "level": "strong",
+          "parameters": {
+            "corruption_percent": 5
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "clear_corruption",
+          "parameters": {}
+        }
+      ]
+    },
+    "cpu_overload": {
+      "levels": [
+        {
+          "level": "mild",
+          "parameters": {
+            "worker_duty_fraction": 0.35
+          }
+        },
+        {
+          "level": "strong",
+          "parameters": {
+            "worker_duty_fraction": 0.8
+          }
+        }
+      ],
+      "actions": [
+        {
+          "id": "reduce_cpu_work",
+          "parameters": {
+            "remaining_fraction": 0.5
+          }
+        },
+        {
+          "id": "reduce_cpu_work",
+          "parameters": {
+            "remaining_fraction": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "max_event_lateness_s": 2
+}

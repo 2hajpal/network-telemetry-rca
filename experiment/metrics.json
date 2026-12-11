@@ -1,0 +1,476 @@
+{
+  "dataset": "dataset",
+  "context_s": 15,
+  "seed": 71,
+  "epochs": 15,
+  "stride": 3,
+  "batch": 48,
+  "patience": 5,
+  "threads": 4,
+  "candidate_ports": true,
+  "excluded_cases": [
+    "link_packet_corruption"
+  ],
+  "conditions": {
+    "joint_without_port_state": {
+      "local_mlp": {
+        "fit": {
+          "epochs": 15,
+          "best_epoch": 12,
+          "validation_selection": 0.4869927167892456,
+          "seconds": 8.11
+        },
+        "test": {
+          "f1": {
+            "normal": 0.899058997631073,
+            "link_down": 0.3682393431663513,
+            "link_flap": 0.6906986832618713,
+            "cpu_overload": 1.0
+          },
+          "precision": {
+            "normal": 0.8729236125946045,
+            "link_down": 0.47337278723716736,
+            "link_flap": 0.6548523306846619,
+            "cpu_overload": 1.0
+          },
+          "recall": {
+            "normal": 0.9268077611923218,
+            "link_down": 0.3013182580471039,
+            "link_flap": 0.7306967973709106,
+            "cpu_overload": 1.0
+          },
+          "support": {
+            "normal": 1134,
+            "link_down": 531,
+            "link_flap": 1062,
+            "cpu_overload": 1062
+          },
+          "confusion": [
+            [
+              1051,
+              5,
+              78,
+              0
+            ],
+            [
+              40,
+              160,
+              331,
+              0
+            ],
+            [
+              113,
+              173,
+              776,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1062
+            ]
+          ],
+          "macro_f1": 0.7394992709159851,
+          "fault_macro_f1": 0.6863126754760742,
+          "location": {
+            "link_down": {
+              "top1": 0.37288135290145874,
+              "top3": 0.44632768630981445,
+              "joint_top1": 0.29001882672309875,
+              "count": 531
+            },
+            "link_flap": {
+              "top1": 0.36346516013145447,
+              "top3": 0.4274953007698059,
+              "joint_top1": 0.16760829091072083,
+              "count": 1062
+            },
+            "cpu_overload": {
+              "top1": 1.0,
+              "top3": 1.0,
+              "joint_top1": 1.0,
+              "count": 1062
+            }
+          },
+          "joint_location_and_type_top1": 0.5250470638275146,
+          "joint_f1": {
+            "normal": 0.899058997631073,
+            "link_down": 0.3544303774833679,
+            "link_flap": 0.1584334671497345,
+            "cpu_overload": 1.0
+          },
+          "joint_macro_f1": 0.6029807329177856,
+          "joint_true_positives": {
+            "normal": 1051,
+            "link_down": 154,
+            "link_flap": 178,
+            "cpu_overload": 1062
+          }
+        }
+      },
+      "local_gnn": {
+        "fit": {
+          "epochs": 15,
+          "best_epoch": 12,
+          "validation_selection": 0.6945910453796387,
+          "seconds": 8.5
+        },
+        "test": {
+          "f1": {
+            "normal": 0.8901098966598511,
+            "link_down": 0.4558710753917694,
+            "link_flap": 0.5792717337608337,
+            "cpu_overload": 1.0
+          },
+          "precision": {
+            "normal": 0.8547077775001526,
+            "link_down": 0.3847150206565857,
+            "link_flap": 0.7150760889053345,
+            "cpu_overload": 1.0
+          },
+          "recall": {
+            "normal": 0.9285714030265808,
+            "link_down": 0.5593220591545105,
+            "link_flap": 0.486817330121994,
+            "cpu_overload": 1.0
+          },
+          "support": {
+            "normal": 1134,
+            "link_down": 531,
+            "link_flap": 1062,
+            "cpu_overload": 1062
+          },
+          "confusion": [
+            [
+              1053,
+              50,
+              31,
+              0
+            ],
+            [
+              59,
+              297,
+              175,
+              0
+            ],
+            [
+              120,
+              425,
+              517,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1062
+            ]
+          ],
+          "macro_f1": 0.731313169002533,
+          "fault_macro_f1": 0.6783809661865234,
+          "location": {
+            "link_down": {
+              "top1": 0.5536723136901855,
+              "top3": 0.7777777910232544,
+              "joint_top1": 0.3672316372394562,
+              "count": 531
+            },
+            "link_flap": {
+              "top1": 0.5734463334083557,
+              "top3": 0.7580037713050842,
+              "joint_top1": 0.21092279255390167,
+              "count": 1062
+            },
+            "cpu_overload": {
+              "top1": 1.0,
+              "top3": 1.0,
+              "joint_top1": 1.0,
+              "count": 1062
+            }
+          },
+          "joint_location_and_type_top1": 0.557815432548523,
+          "joint_f1": {
+            "normal": 0.8901098966598511,
+            "link_down": 0.29930928349494934,
+            "link_flap": 0.250980406999588,
+            "cpu_overload": 1.0
+          },
+          "joint_macro_f1": 0.6100999116897583,
+          "joint_true_positives": {
+            "normal": 1053,
+            "link_down": 195,
+            "link_flap": 224,
+            "cpu_overload": 1062
+          }
+        }
+      },
+      "local_transformer": {
+        "fit": {
+          "epochs": 14,
+          "best_epoch": 9,
+          "validation_selection": 0.9169136881828308,
+          "seconds": 127.1
+        },
+        "test": {
+          "f1": {
+            "normal": 0.9821816682815552,
+            "link_down": 0.9369024634361267,
+            "link_flap": 0.949216902256012,
+            "cpu_overload": 1.0
+          },
+          "precision": {
+            "normal": 0.9682947993278503,
+            "link_down": 0.9514563083648682,
+            "link_flap": 0.9569377899169922,
+            "cpu_overload": 1.0
+          },
+          "recall": {
+            "normal": 0.9964726567268372,
+            "link_down": 0.9227871894836426,
+            "link_flap": 0.9416195750236511,
+            "cpu_overload": 1.0
+          },
+          "support": {
+            "normal": 1134,
+            "link_down": 531,
+            "link_flap": 1062,
+            "cpu_overload": 1062
+          },
+          "confusion": [
+            [
+              1130,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              490,
+              41,
+              0
+            ],
+            [
+              37,
+              25,
+              1000,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1062
+            ]
+          ],
+          "macro_f1": 0.9670752286911011,
+          "fault_macro_f1": 0.9620397686958313,
+          "location": {
+            "link_down": {
+              "top1": 0.9811676144599915,
+              "top3": 1.0,
+              "joint_top1": 0.9152542352676392,
+              "count": 531
+            },
+            "link_flap": {
+              "top1": 0.9077212810516357,
+              "top3": 0.9990583658218384,
+              "joint_top1": 0.8578154444694519,
+              "count": 1062
+            },
+            "cpu_overload": {
+              "top1": 1.0,
+              "top3": 1.0,
+              "joint_top1": 1.0,
+              "count": 1062
+            }
+          },
+          "joint_location_and_type_top1": 0.9261770248413086,
+          "joint_f1": {
+            "normal": 0.9821816682815552,
+            "link_down": 0.9292542934417725,
+            "link_flap": 0.8647366166114807,
+            "cpu_overload": 1.0
+          },
+          "joint_macro_f1": 0.9440431594848633,
+          "joint_true_positives": {
+            "normal": 1130,
+            "link_down": 486,
+            "link_flap": 911,
+            "cpu_overload": 1062
+          }
+        }
+      },
+      "local_gnn_transformer": {
+        "fit": {
+          "epochs": 15,
+          "best_epoch": 14,
+          "validation_selection": 0.9546803832054138,
+          "seconds": 133.01
+        },
+        "test": {
+          "f1": {
+            "normal": 0.9873748421669006,
+            "link_down": 0.9674952030181885,
+            "link_flap": 0.9701563119888306,
+            "cpu_overload": 1.0
+          },
+          "precision": {
+            "normal": 0.9750645160675049,
+            "link_down": 0.9825242757797241,
+            "link_flap": 0.9761677980422974,
+            "cpu_overload": 1.0
+          },
+          "recall": {
+            "normal": 1.0,
+            "link_down": 0.9529190063476562,
+            "link_flap": 0.9642184376716614,
+            "cpu_overload": 1.0
+          },
+          "support": {
+            "normal": 1134,
+            "link_down": 531,
+            "link_flap": 1062,
+            "cpu_overload": 1062
+          },
+          "confusion": [
+            [
+              1134,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              506,
+              25,
+              0
+            ],
+            [
+              29,
+              9,
+              1024,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1062
+            ]
+          ],
+          "macro_f1": 0.9812566041946411,
+          "fault_macro_f1": 0.9792172312736511,
+          "location": {
+            "link_down": {
+              "top1": 0.9962335228919983,
+              "top3": 1.0,
+              "joint_top1": 0.9529190063476562,
+              "count": 531
+            },
+            "link_flap": {
+              "top1": 0.9661017060279846,
+              "top3": 1.0,
+              "joint_top1": 0.9369114637374878,
+              "count": 1062
+            },
+            "cpu_overload": {
+              "top1": 1.0,
+              "top3": 1.0,
+              "joint_top1": 1.0,
+              "count": 1062
+            }
+          },
+          "joint_location_and_type_top1": 0.9653484225273132,
+          "joint_f1": {
+            "normal": 0.9873748421669006,
+            "link_down": 0.9674952030181885,
+            "link_flap": 0.9426811933517456,
+            "cpu_overload": 1.0
+          },
+          "joint_macro_f1": 0.9743877649307251,
+          "joint_true_positives": {
+            "normal": 1134,
+            "link_down": 506,
+            "link_flap": 995,
+            "cpu_overload": 1062
+          }
+        }
+      }
+    }
+  },
+  "inputs_by_port_state": {
+    "without_port_state": {
+      "edge": [
+        [
+          "sender_tx_bps",
+          "bit/s"
+        ],
+        [
+          "receiver_rx_bps",
+          "bit/s"
+        ],
+        [
+          "sender_tx_pps",
+          "packet/s"
+        ],
+        [
+          "receiver_rx_pps",
+          "packet/s"
+        ],
+        [
+          "sender_tx_errors_per_second",
+          "error/s"
+        ],
+        [
+          "receiver_rx_errors_per_second",
+          "error/s"
+        ],
+        [
+          "sender_tx_dropped_per_second",
+          "packet/s"
+        ],
+        [
+          "receiver_rx_dropped_per_second",
+          "packet/s"
+        ]
+      ],
+      "cpu": [
+        [
+          "utilization_pct_of_quota",
+          "percent"
+        ]
+      ]
+    }
+  },
+  "history_by_variant": {
+    "local_mlp": 1,
+    "local_gnn": 1,
+    "local_transformer": 15,
+    "local_gnn_transformer": 15
+  },
+  "classes": [
+    "normal",
+    "link_down",
+    "link_flap",
+    "cpu_overload"
+  ],
+  "datasets": {
+    "train": {
+      "backgrounds": 42,
+      "rca": 17682,
+      "whatif": 377
+    },
+    "validation": {
+      "backgrounds": 9,
+      "rca": 3789,
+      "whatif": 80
+    },
+    "test": {
+      "backgrounds": 9,
+      "rca": 3789,
+      "whatif": 81
+    }
+  },
+  "plan_hash": "5b7506a3f05b0be88c89c2dd3c22f2d5903b6145c453897eb99b63dfae1b9586"
+}

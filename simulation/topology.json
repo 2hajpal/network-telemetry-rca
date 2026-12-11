@@ -1,0 +1,738 @@
+{
+  "nodes": [
+    {
+      "id": "101",
+      "original_type": "router"
+    },
+    {
+      "id": "102",
+      "original_type": "router"
+    },
+    {
+      "id": "103",
+      "original_type": "router"
+    },
+    {
+      "id": "104",
+      "original_type": "router"
+    },
+    {
+      "id": "105",
+      "original_type": "router"
+    },
+    {
+      "id": "106",
+      "original_type": "router"
+    },
+    {
+      "id": "107",
+      "original_type": "router"
+    },
+    {
+      "id": "108",
+      "original_type": "router"
+    },
+    {
+      "id": "109",
+      "original_type": "router"
+    },
+    {
+      "id": "110",
+      "original_type": "router"
+    },
+    {
+      "id": "111",
+      "original_type": "router"
+    },
+    {
+      "id": "112",
+      "original_type": "router"
+    },
+    {
+      "id": "113",
+      "original_type": "router"
+    },
+    {
+      "id": "114",
+      "original_type": "router"
+    },
+    {
+      "id": "115",
+      "original_type": "router"
+    },
+    {
+      "id": "116",
+      "original_type": "router"
+    },
+    {
+      "id": "117",
+      "original_type": "router"
+    },
+    {
+      "id": "118",
+      "original_type": "router"
+    },
+    {
+      "id": "119",
+      "original_type": "router"
+    },
+    {
+      "id": "120",
+      "original_type": "router"
+    },
+    {
+      "id": "121",
+      "original_type": "router"
+    },
+    {
+      "id": "122",
+      "original_type": "router"
+    },
+    {
+      "id": "123",
+      "original_type": "router"
+    },
+    {
+      "id": "124",
+      "original_type": "router"
+    },
+    {
+      "id": "125",
+      "original_type": "router"
+    },
+    {
+      "id": "126",
+      "original_type": "router"
+    },
+    {
+      "id": "127",
+      "original_type": "router"
+    },
+    {
+      "id": "128",
+      "original_type": "l3_switch"
+    },
+    {
+      "id": "129",
+      "original_type": "l3_switch"
+    },
+    {
+      "id": "130",
+      "original_type": "l3_switch"
+    },
+    {
+      "id": "131",
+      "original_type": "l3_switch"
+    },
+    {
+      "id": "132",
+      "original_type": "l3_switch"
+    },
+    {
+      "id": "133",
+      "original_type": "router"
+    },
+    {
+      "id": "134",
+      "original_type": "router"
+    }
+  ],
+  "links": [
+    {
+      "id": "link_101_111",
+      "ends": [
+        "101",
+        "111"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_067",
+          "port_065"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_101_113",
+      "ends": [
+        "101",
+        "113"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_068",
+          "port_049"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_101_114",
+      "ends": [
+        "101",
+        "114"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_069",
+          "port_057"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_102_103",
+      "ends": [
+        "102",
+        "103"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_044",
+          "port_055"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_102_107",
+      "ends": [
+        "102",
+        "107"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_045",
+          "port_023"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_103_104",
+      "ends": [
+        "103",
+        "104"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_056",
+          "port_053"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_104_129",
+      "ends": [
+        "104",
+        "129"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_054",
+          "port_052"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_105_108",
+      "ends": [
+        "105",
+        "108"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_007",
+          "port_010"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_106_107",
+      "ends": [
+        "106",
+        "107"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_014",
+          "port_022"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_106_108",
+      "ends": [
+        "106",
+        "108"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_013",
+          "port_011"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_109_110",
+      "ends": [
+        "109",
+        "110"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_043",
+          "port_070"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_110_130",
+      "ends": [
+        "110",
+        "130"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_071",
+          "port_030"
+        ],
+        [
+          "port_071",
+          "port_031"
+        ],
+        [
+          "port_071",
+          "port_032"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_111_112",
+      "ends": [
+        "111",
+        "112"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_066",
+          "port_061"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_112_113",
+      "ends": [
+        "112",
+        "113"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_060",
+          "port_048"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_113_115",
+      "ends": [
+        "113",
+        "115"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_050",
+          "port_064"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_114_115",
+      "ends": [
+        "114",
+        "115"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_072",
+          "port_073"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_114_116",
+      "ends": [
+        "114",
+        "116"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_058",
+          "port_046"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_114_117",
+      "ends": [
+        "114",
+        "117"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_059",
+          "port_038"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_115_126",
+      "ends": [
+        "115",
+        "126"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_062",
+          "port_006"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_115_127",
+      "ends": [
+        "115",
+        "127"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_063",
+          "port_037"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_116_118",
+      "ends": [
+        "116",
+        "118"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_047",
+          "port_018"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_117_119",
+      "ends": [
+        "117",
+        "119"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_039",
+          "port_020"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_118_120",
+      "ends": [
+        "118",
+        "120"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_019",
+          "port_015"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_119_121",
+      "ends": [
+        "119",
+        "121"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_021",
+          "port_033"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_120_121",
+      "ends": [
+        "120",
+        "121"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_017",
+          "port_035"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_120_122",
+      "ends": [
+        "120",
+        "122"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_016",
+          "port_040"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_121_123",
+      "ends": [
+        "121",
+        "123"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_034",
+          "port_008"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_122_124",
+      "ends": [
+        "122",
+        "124"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_041",
+          "port_003"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_123_125",
+      "ends": [
+        "123",
+        "125"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_009",
+          "port_012"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_124_126",
+      "ends": [
+        "124",
+        "126"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_004",
+          "port_005"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_125_127",
+      "ends": [
+        "125",
+        "127"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          null,
+          "port_036"
+        ]
+      ],
+      "source_port_pending": true
+    },
+    {
+      "id": "link_128_129",
+      "ends": [
+        "128",
+        "129"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_042",
+          "port_051"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_130_131",
+      "ends": [
+        "130",
+        "131"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_028",
+          "port_024"
+        ],
+        [
+          "port_029",
+          "port_026"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_131_132",
+      "ends": [
+        "131",
+        "132"
+      ],
+      "source": "port_pairs",
+      "port_pairs": [
+        [
+          "port_025",
+          "port_001"
+        ],
+        [
+          "port_027",
+          "port_002"
+        ]
+      ],
+      "source_port_pending": false
+    },
+    {
+      "id": "link_101_133",
+      "ends": [
+        "101",
+        "133"
+      ],
+      "source": "rrs",
+      "port_pairs": null,
+      "source_port_pending": false
+    },
+    {
+      "id": "link_102_134",
+      "ends": [
+        "102",
+        "134"
+      ],
+      "source": "rrs",
+      "port_pairs": null,
+      "source_port_pending": false
+    },
+    {
+      "id": "link_103_133",
+      "ends": [
+        "103",
+        "133"
+      ],
+      "source": "rrs",
+      "port_pairs": null,
+      "source_port_pending": false
+    },
+    {
+      "id": "link_109_133",
+      "ends": [
+        "109",
+        "133"
+      ],
+      "source": "rrs",
+      "port_pairs": null,
+      "source_port_pending": false
+    },
+    {
+      "id": "link_111_134",
+      "ends": [
+        "111",
+        "134"
+      ],
+      "source": "rrs",
+      "port_pairs": null,
+      "source_port_pending": false
+    },
+    {
+      "id": "link_112_134",
+      "ends": [
+        "112",
+        "134"
+      ],
+      "source": "rrs",
+      "port_pairs": null,
+      "source_port_pending": false
+    },
+    {
+      "id": "link_113_133",
+      "ends": [
+        "113",
+        "133"
+      ],
+      "source": "rrs",
+      "port_pairs": null,
+      "source_port_pending": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+.venv*/
+.nika/
+.lab-sessions/
+__pycache__/
+dataset/
+checkpoints/
+outputs/
+.release-cache/
